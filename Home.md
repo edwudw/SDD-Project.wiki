@@ -9,20 +9,28 @@ This program was designed to allow physics students to easily calculate projecti
 
 Step 1: Double click Projectile_Motion.exe
 ![](https://github.com/spider93287/SDD-Project/blob/master/Pictures/pic1.PNG)
+
 Step 2: Choose Initial velocity or Range and enter the corresponding variable, then click OK.
 ![](https://github.com/spider93287/SDD-Project/blob/master/Pictures/pic2.PNG)
+
 Step 3: Select Angle, Time (or Maximum Height if it is an option) and enter the corresponding variable, then click OK.
 ![](https://github.com/spider93287/SDD-Project/blob/master/Pictures/pic3.PNG)
+
 Step 4: Enter the corresponding variable, then click OK.
 ![](https://github.com/spider93287/SDD-Project/blob/master/Pictures/pic4.PNG)
+
 Step 5: Wait for the program to finish loading
 ![](https://github.com/spider93287/SDD-Project/blob/master/Pictures/pic5.PNG)
+
 Step 6: The program will load a graph and show all the other variables for the projectile motion. 
 ![](https://github.com/spider93287/SDD-Project/blob/master/Pictures/pic6.PNG)
+
 Step 7: You can now calculate the velocity of the projectile at any point in the graph. Enter the point of time in the box here. Then click the Calculate button.
 ![](https://github.com/spider93287/SDD-Project/blob/master/Pictures/pic7.PNG)
+
 Step 8: The program will show this velocity below.
 ![](https://github.com/spider93287/SDD-Project/blob/master/Pictures/pic8.PNG)
+
 Step 9: If you would like to reset the program and enter another variable, click “Reset Program”
 ![](https://github.com/spider93287/SDD-Project/blob/master/Pictures/pic9.PNG)
 
